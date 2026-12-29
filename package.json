@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": { "build": "esbuild main.js --bundle --format=esm --minify --outfile=app.js" },
+  "dependencies": { "@cosmograph/cosmograph": "2.6.1" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
