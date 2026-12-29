@@ -1,0 +1,10 @@
+pandas
+numpy<2.5
+numba>=0.68
+scikit-learn
+umap-learn
+sentence-transformers
+keybert
+duckdb
+rich
+pyarrow
