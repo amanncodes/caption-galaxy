@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+session.json
+captions.csv
+clean.csv
+vectors.npy
+data.json
